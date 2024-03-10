@@ -1,4 +1,4 @@
-#Gereksinimler 
+# Gereksinimler 
 1. Giriş Yapma
 2. Üye olma
 3. Sefer ekleme
@@ -10,5 +10,5 @@
 9. Hesap silme
 10.Sefer Sorgula
 
-#Gereksinim Dağılımları
-1.[Fatih köseçakmak gereksinimleri]()
+# Gereksinim Dağılımları
+1.[Fatih köseçakmak gereksinimleri](https://github.com/fatihkosecakmak/kosecakmak-tourism/wiki/Fatih-K%C3%B6se%C3%A7akmak-Gereksinimi)
